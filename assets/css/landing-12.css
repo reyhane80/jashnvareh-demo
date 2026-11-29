@@ -27,7 +27,7 @@
 .section--pattern{background-color:var(--surface)}
 .section--pattern::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='70' height='70'><g fill='%235a3620'><ellipse cx='16' cy='18' rx='6' ry='8.5' transform='rotate(-30 16 18)'/><ellipse cx='50' cy='50' rx='5' ry='7' transform='rotate(35 50 50)'/></g><g stroke='%23ffffff' stroke-opacity='.35' stroke-width='1.2' fill='none'><path d='M12 12q6 6 8 13' /><path d='M47 44q5 5 6 12'/></g></svg>");opacity:0.12;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);pointer-events:none}
 .section--pattern>.container{position:relative}
-
+.v2 .fz-media img{object-fit:cover;width:100%;height:100%}.v2 .fz-media{padding:0;overflow:hidden}
 /* رنگ‌های مکمل نسخه‌ی ۲ */
 :root{--deep:#2e1c10;--deep2:#4a2d1a;--cream:#f1e6d8;--blush:#f8e9dc;--hi:#f3c56b;--prod-bg:#ffffff;--footer-bg:#2e1c10}
 .hx-title{line-height:1.6}
