@@ -4,14 +4,14 @@
  * برای تغییر رنگ کافی است مقادیر زیر را عوض کنید.
  */
 :root{
-  --bg:#09090f;
-  --surface:#14141d;
-  --surface2:#1b1b27;
-  --text:#f4f4ff;
-  --muted:#a9a9c2;
-  --primary:#ff2bd6;
+  --bg:#030303;
+  --surface:#111111;
+  --surface2:#1a1a1a;
+  --text:#f5f5f5;
+  --muted:#a6a6a6;
+  --primary:#e50914;
   --primary-ink:#ffffff;
-  --accent:#22e1ff;
+  --accent:#ff3b30;
   --line:rgba(255,255,255,.1);
   --radius:20px;
   --radius-sm:min(20px,12px);
@@ -20,14 +20,14 @@
   --footer-bg:#000000;
   --footer-ink:#ece8e4;
   --pattern-on-primary:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='44' height='44'><path d='M44 0H0v44' fill='none' stroke='%23ffffff' stroke-width='1'/></svg>");
-  --ink-bg:#1b1b27;
-  --amz:#ff2bd6;
+  --ink-bg:#1a1a1a;
+  --amz:#e50914;
   --amz-ink:#ffffff;
 }
 .section--pattern{background-color:var(--surface)}
-.section--pattern::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='44' height='44'><path d='M44 0H0v44' fill='none' stroke='%2322e1ff' stroke-width='1'/></svg>");opacity:0.16;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);pointer-events:none}
+.section--pattern::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='44' height='44'><path d='M44 0H0v44' fill='none' stroke='%23ff3b30' stroke-width='1'/></svg>");opacity:0.16;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);pointer-events:none}
 .section--pattern>.container{position:relative}
-.bn--1 .bn-float img{object-position:20% 50%}
+.hx{position:relative;isolation:isolate;overflow:hidden}.hx::before{content:"BLACK FRIDAY";position:absolute;z-index:-1;inset-inline:0;bottom:-.18em;text-align:center;font:900 clamp(5rem,15vw,15rem)/1 var(--font-en,system-ui),sans-serif;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.07);white-space:nowrap;direction:ltr}.hx::after{content:"";position:absolute;z-index:-1;width:60vw;height:60vw;max-width:820px;max-height:820px;border-radius:50%;inset-inline-end:-8%;top:50%;translate:0 -50%;background:radial-gradient(closest-side,rgba(229,9,20,.32),transparent 70%)}.hx-main{border:0;border-radius:0;box-shadow:none;aspect-ratio:auto;-webkit-mask-image:radial-gradient(72% 80% at 50% 52%,#000 58%,transparent 100%);mask-image:radial-gradient(72% 80% at 50% 52%,#000 58%,transparent 100%)}.hx-title em{color:var(--primary)}.bn--1 .bn-float img{object-position:50% 50%}
 /* رنگ‌های مکمل نسخه‌ی ۲ */
-:root{--deep:#160826;--deep2:#2a0d45;--cream:#111119;--blush:#1a1226;--hi:#22e1ff;--prod-bg:#ffffff;--footer-bg:#160826}
+:root{--deep:#140000;--deep2:#4a0508;--cream:#0e0e0e;--blush:#1a0a0b;--hi:#ff3b30;--prod-bg:#ffffff;--footer-bg:#140000}
 .hx-title{font-weight:400;line-height:1.35}.amz-w1{font-weight:400}.ab-title{font-weight:400}
