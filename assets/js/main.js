@@ -120,11 +120,31 @@
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
-    }, { rootMargin: '0px 0px -8% 0px' });
+    }, { rootMargin: '0px 0px 15% 0px' });
     $$('.reveal').forEach(function (el) { io.observe(el); });
   } else {
     $$('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
+
+  /* ---------- خرید بر اساس بودجه (تب‌ها) ---------- */
+  $$('[data-budget]').forEach(function (box) {
+    var tabs = $$('[data-bg-tab]', box);
+    function show(t) {
+      tabs.forEach(function (b) {
+        var on = b === t, p = document.getElementById(b.getAttribute('aria-controls'));
+        b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1;
+        if (p) p.hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t); });
+      t.addEventListener('keydown', function (ev) {
+        var d = { ArrowDown: 1, ArrowLeft: 1, ArrowUp: -1, ArrowRight: -1 }[ev.key];
+        if (!d) return; ev.preventDefault();
+        var n = tabs[(i + d + tabs.length) % tabs.length]; show(n); n.focus();
+      });
+    });
+  });
 
   /* ---------- شمارش معکوس ----------
    * روی عنصر .countdown یکی از این دو را بگذارید:

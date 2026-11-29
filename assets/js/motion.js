@@ -67,7 +67,7 @@
     if (!('IntersectionObserver' in window)) return function (el) { el.classList.add('is-in'); };
     var io = new IntersectionObserver(function (ens) {
       ens.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); if (en.target._onIn) en.target._onIn(); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+    }, { rootMargin: '0px 0px 15% 0px', threshold: 0 });
     return function (el, cb) { if (cb) el._onIn = cb; io.observe(el); };
   })();
 
