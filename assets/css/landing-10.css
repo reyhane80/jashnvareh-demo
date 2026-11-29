@@ -4,30 +4,30 @@
  * برای تغییر رنگ کافی است مقادیر زیر را عوض کنید.
  */
 :root{
-  --bg:#072226;
-  --surface:#0d3236;
-  --surface2:#103b40;
-  --text:#f6efdc;
-  --muted:#b9c9c4;
-  --primary:#d4af37;
-  --primary-ink:#072226;
-  --accent:#3fb8a6;
-  --line:rgba(212,175,55,.2);
+  --bg:#fbf8f2;
+  --surface:#ffffff;
+  --surface2:#f1ece1;
+  --text:#14324a;
+  --muted:#5d6f7c;
+  --primary:#1f4e6b;
+  --primary-ink:#ffffff;
+  --accent:#c9a24a;
+  --line:#e8e0d0;
   --radius:20px;
   --radius-sm:min(20px,12px);
   --btn-radius:calc(20px * .6);
   --font-display:'Aref Ruqaa','Vazirmatn',sans-serif;
-  --footer-bg:#04191b;
+  --footer-bg:#0f2d42;
   --footer-ink:#ece8e4;
   --pattern-on-primary:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><g fill='%23ffffff'><path d='m16 10 1.4 3.6 3.6 1.4-3.6 1.4L16 20l-1.4-3.6L11 15l3.6-1.4Z'/><circle cx='60' cy='22' r='1.5'/><circle cx='40' cy='62' r='1.2'/><path d='m62 52 1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1Z'/></g></svg>");
-  --ink-bg:#103b40;
-  --amz:#d4af37;
-  --amz-ink:#072226;
+  --ink-bg:#14324a;
+  --amz:#1f4e6b;
+  --amz-ink:#ffffff;
 }
 .section--pattern{background-color:var(--surface)}
-.section--pattern::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><g fill='%233fb8a6'><path d='m16 10 1.4 3.6 3.6 1.4-3.6 1.4L16 20l-1.4-3.6L11 15l3.6-1.4Z'/><circle cx='60' cy='22' r='1.5'/><circle cx='40' cy='62' r='1.2'/><path d='m62 52 1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1Z'/></g></svg>");opacity:0.16;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);pointer-events:none}
+.section--pattern::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><g fill='%231f4e6b'><path d='m16 10 1.4 3.6 3.6 1.4-3.6 1.4L16 20l-1.4-3.6L11 15l3.6-1.4Z'/><circle cx='60' cy='22' r='1.5'/><circle cx='40' cy='62' r='1.2'/><path d='m62 52 1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1Z'/></g></svg>");opacity:0.12;-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);pointer-events:none}
 .section--pattern>.container{position:relative}
-
+.v2 .fz-media img{object-fit:cover;width:100%;height:100%}.v2 .fz-media{padding:0;overflow:hidden}.hx-cal{position:absolute;bottom:-6px;inset-inline-end:-6px;width:150px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--surface);box-shadow:0 20px 40px -20px rgba(15,45,66,.6);animation:hxFloat 6s ease-in-out infinite}.hx-cal img{width:100%;height:100%;object-fit:cover}@media (max-width:640px){.hx-cal{width:96px}}.sx--amazing .amz--v2{background:linear-gradient(135deg,var(--deep),var(--deep2))}
 /* رنگ‌های مکمل نسخه‌ی ۲ */
-:root{--deep:#041719;--deep2:#0a2e33;--cream:#0b2c30;--blush:#123a3f;--hi:#e8c75a;--prod-bg:#ffffff;--footer-bg:#041719}
+:root{--deep:#0f2d42;--deep2:#1f4e6b;--cream:#f6f1e7;--blush:#eef4f6;--hi:#e6c573;--prod-bg:#ffffff;--footer-bg:#0f2d42}
 
