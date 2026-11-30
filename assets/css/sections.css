@@ -802,3 +802,4 @@
 /* تصویر واحد پکیج */
 .bx-media:has(.bx-one){aspect-ratio:16/9}
 .bx-one{position:absolute;inset:0}.bx-one img{width:100%;height:100%;object-fit:contain;background:#f4f4f6}
+.bx-media:has(.bx-one){aspect-ratio:1408/768}.bx-one img{object-fit:cover}
