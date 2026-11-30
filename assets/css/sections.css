@@ -587,3 +587,172 @@
 .bg-name{min-height:0}
 .bg-tx{padding-bottom:8px}
 .bg-foot{margin-top:auto;padding-top:6px}
+/* ===== خرید بر اساس بودجه: یک کارت یکپارچه ===== */
+.bg2{display:block;position:relative;isolation:isolate;overflow:hidden;padding:clamp(22px,3.4vw,44px);border-radius:36px;color:#fff;
+ background:radial-gradient(60% 80% at 100% 0%,color-mix(in srgb,var(--primary) 55%,transparent),transparent 70%),linear-gradient(150deg,var(--deep2),var(--deep));
+ box-shadow:0 40px 80px -50px color-mix(in srgb,var(--deep) 80%,transparent)}
+.bg2::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.16) 1.2px,transparent 1.3px);background-size:22px 22px;
+ -webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);mask-image:linear-gradient(180deg,#000,transparent 70%)}
+.bg2::after{content:"";position:absolute;z-index:-1;width:380px;height:380px;top:-190px;inset-inline-start:-120px;border-radius:50%;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 60px rgba(255,255,255,.03)}
+.bg2-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:clamp(20px,2.6vw,30px)}
+.bg2-cap{flex:1 1 320px;min-width:0}
+.bg2 .sx-eyebrow{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#fff}
+.bg2 .sx-title{color:#fff;margin:12px 0 8px;white-space:nowrap;font-size:clamp(1.5rem,2.6vw,2.15rem)}
+.bg2 .sx-title::after{inset-inline-start:0;translate:0 0}
+.bg2-cap p{opacity:.82;font-size:.95rem;line-height:1.9;margin:14px 0 0}
+.bg2 .bg-tabs{display:flex;gap:8px;flex:0 1 auto;flex-wrap:wrap;padding:6px;border-radius:22px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.bg2 .bg-tab{width:auto;padding:9px 14px 9px 16px;border-radius:16px;background:transparent;border:0}
+.bg2 .bg-tab:hover{background:rgba(255,255,255,.1)}
+.bg2 .bg-tab[aria-selected="true"]{background:#fff;color:var(--deep);transform:none;box-shadow:0 10px 24px -12px rgba(0,0,0,.5)}
+.bg2 .bg-tab-ic{width:36px;height:36px;border-radius:11px}
+.bg2 .bg-panel{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-columns:auto;gap:16px}
+.bg2 .bg-card{background:#fff;border:0;color:var(--text,#222);box-shadow:0 20px 40px -26px rgba(0,0,0,.6)}
+.mode-dark .bg2 .bg-card{background:var(--surface);color:var(--text)}
+.bg2 .bg-media{background:#fff;border-radius:18px;aspect-ratio:1}
+.bg2 .bg-media img{width:100%;height:100%;object-fit:contain}
+.mode-dark .bg2 .bg-media{background:#fff}
+@media (max-width:1000px){.bg2 .bg-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.bg2-head{align-items:stretch}.bg2 .bg-tabs{width:100%}.bg2 .bg-tab{flex:1;justify-content:center}}
+@media (max-width:640px){.bg2 .sx-title{white-space:normal}.bg2{border-radius:26px;padding:18px}.bg2 .bg-tabs{display:grid;grid-template-columns:1fr}.bg2 .bg-tab{justify-content:flex-start}.bg2 .bg-panel{gap:10px}}
+/* ===== نشان درباره‌ی ما ===== */
+.ab2-badge-ic{width:50px;height:50px;border-radius:15px;background:linear-gradient(135deg,color-mix(in srgb,var(--primary) 80%,#fff),var(--primary));color:#fff;box-shadow:0 10px 20px -10px var(--primary),inset 0 1px 0 rgba(255,255,255,.35)}
+.ab2-badge-ic .icon{width:26px;height:26px;stroke-width:2}
+.mode-dark .ab2-badge-ic{color:#fff}
+/* ===== سوالات متداول: کارت‌های جدا ===== */
+.v2 .fq2 .faq-item{background:var(--surface);border:1px solid color-mix(in srgb,var(--primary) 16%,var(--line));box-shadow:0 14px 30px -26px color-mix(in srgb,var(--deep) 60%,transparent)}
+.v2 .fq2 .faq-item:hover{border-color:color-mix(in srgb,var(--primary) 40%,transparent)}
+.fq2 .faq-q::before{content:"?";flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-weight:900;font-size:1rem;background:color-mix(in srgb,var(--primary) 12%,var(--surface));color:var(--primary);transition:background .3s,color .3s}
+.fq2 .faq-item.is-open .faq-q::before{background:var(--primary);color:var(--primary-ink)}
+.fq2 .faq-q .icon{flex:none;width:30px;height:30px;padding:7px;border-radius:50%;background:color-mix(in srgb,var(--primary) 10%,var(--surface));color:var(--primary)}
+.mode-dark .v2 .fq2 .faq-item,.mode-dark .fq2 .faq-item{background:var(--surface2);border-color:var(--line)}
+.mode-dark .fq2 .faq-q::before{color:var(--accent)}
+.amz-track{cursor:grab}.amz-track.is-drag{cursor:grabbing;scroll-snap-type:none;user-select:none}.amz-track.is-drag *{pointer-events:none}
+/* ===== تصویر پکیج: کلاژ محصولات همان پکیج ===== */
+.bx-col{position:absolute;inset:0;display:grid;gap:8px;padding:10px;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;
+ background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--primary) 18%,var(--surface)),color-mix(in srgb,var(--primary) 6%,var(--surface)))}
+.bx-col span{display:grid;place-items:center;overflow:hidden;border-radius:16px;background:#fff;box-shadow:0 10px 22px -16px rgba(0,0,0,.45)}
+.bx-col span img{width:100%;height:100%;object-fit:contain}
+.bx-col--3 span:first-child{grid-row:span 2}
+.mode-dark .bx-col{background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--primary) 30%,var(--surface)),var(--surface2))}
+.bx-col span{position:relative}
+.bx-col span img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain}
+.bx:hover .bx-col img{transform:scale(1.06)}
+/* ===== پس‌زمینه‌ی الگودار و المان‌های شناور هیرو ===== */
+.hx-deco{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.hx-pat{position:absolute;inset:0;opacity:.55;
+ background-image:radial-gradient(color-mix(in srgb,var(--primary) 34%,transparent) 1.3px,transparent 1.5px),
+  linear-gradient(color-mix(in srgb,var(--primary) 7%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--primary) 7%,transparent) 1px,transparent 1px);
+ background-size:26px 26px,78px 78px,78px 78px;background-position:0 0,-1px -1px,-1px -1px;
+ -webkit-mask-image:radial-gradient(60% 75% at 22% 45%,#000 0%,transparent 75%);mask-image:radial-gradient(60% 75% at 22% 45%,#000 0%,transparent 75%)}
+.hx-deco::before,.hx-deco::after{content:"";position:absolute;border-radius:50%;filter:blur(10px)}
+.hx-deco::before{width:46vw;height:46vw;max-width:640px;max-height:640px;left:-8%;top:-18%;background:radial-gradient(closest-side,color-mix(in srgb,var(--primary) 16%,transparent),transparent)}
+.hx-deco::after{width:34vw;height:34vw;max-width:480px;max-height:480px;right:-6%;bottom:-24%;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 18%,transparent),transparent)}
+.hd{position:absolute;display:block;animation:hdFloat 9s ease-in-out infinite}
+.hd1{width:84px;height:84px;left:6%;top:14%;border-radius:50%;border:2px dashed color-mix(in srgb,var(--primary) 40%,transparent);animation:hdSpin 26s linear infinite}
+.hd2{width:16px;height:16px;left:44%;top:12%;border-radius:5px;background:var(--accent);opacity:.75;rotate:20deg}
+.hd3{width:12px;height:12px;left:4%;bottom:18%;border-radius:50%;background:var(--primary);opacity:.55;animation-delay:-3s}
+.hd4{width:120px;height:120px;left:40%;bottom:-40px;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent);animation-duration:12s}
+.hd5{width:22px;height:22px;left:47%;top:58%;background:color-mix(in srgb,var(--primary) 55%,transparent);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation-delay:-5s}
+.hd6{width:10px;height:10px;right:6%;top:20%;border-radius:50%;background:var(--accent);opacity:.6;animation-delay:-2s}
+@keyframes hdFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes hdSpin{to{transform:rotate(360deg)}}
+.mode-dark .hx-pat{opacity:.3}
+@media (max-width:860px){.hd1,.hd4,.hd5{display:none}}
+@media (prefers-reduced-motion:reduce){.hd{animation:none}}
+/* ===== جداکننده‌ی متحرک زیر هیرو ===== */
+.sx-div{position:relative;z-index:2;display:flex;align-items:center;gap:14px;max-width:1240px;margin:-13px auto -13px;padding-inline:20px;height:26px}
+.sx-div-line{flex:1;height:2px;border-radius:2px;position:relative;overflow:hidden;
+ background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--primary) 45%,transparent) 30%,color-mix(in srgb,var(--accent) 55%,transparent) 70%,transparent)}
+.sx-div-line:last-child{transform:scaleX(-1)}
+.sx-div-line::after{content:"";position:absolute;top:-2px;bottom:-2px;width:22%;left:-25%;border-radius:4px;
+ background:linear-gradient(90deg,transparent,#fff,transparent);box-shadow:0 0 12px var(--accent);animation:divShine 3.6s ease-in-out infinite}
+@keyframes divShine{0%{left:-25%}60%,100%{left:105%}}
+.sx-div-gem{flex:none;display:flex;gap:6px;align-items:center;padding:7px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line);box-shadow:0 10px 24px -14px color-mix(in srgb,var(--deep) 60%,transparent)}
+.sx-div-gem i{width:7px;height:7px;border-radius:50%;background:var(--primary);animation:divDot 1.8s ease-in-out infinite}
+.sx-div-gem i:nth-child(2){width:9px;height:9px;background:var(--accent);animation-delay:.2s}
+.sx-div-gem i:nth-child(3){animation-delay:.4s}
+@keyframes divDot{0%,100%{transform:scale(.7);opacity:.6}50%{transform:scale(1.15);opacity:1}}
+@media (prefers-reduced-motion:reduce){.sx-div-line::after,.sx-div-gem i{animation:none}}
+.hx-pat{opacity:1;background-size:24px 24px,72px 72px,72px 72px;
+ -webkit-mask-image:radial-gradient(48% 70% at 18% 50%,#000 10%,transparent 80%),radial-gradient(40% 60% at 92% 12%,#000 0%,transparent 75%);
+ mask-image:radial-gradient(48% 70% at 18% 50%,#000 10%,transparent 80%),radial-gradient(40% 60% at 92% 12%,#000 0%,transparent 75%)}
+/* ===== دسته‌بندی‌ها: یک کارت یکپارچه ===== */
+.cx-panel{position:relative;isolation:isolate;overflow:hidden;padding:clamp(26px,4vw,52px) clamp(16px,3.4vw,44px);border-radius:38px;
+ background:radial-gradient(70% 90% at 100% 0%,color-mix(in srgb,var(--primary) 12%,transparent),transparent 70%),radial-gradient(60% 80% at 0% 100%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 70%),var(--cream);
+ border:1px solid color-mix(in srgb,var(--primary) 12%,var(--line));box-shadow:0 40px 80px -60px color-mix(in srgb,var(--deep) 70%,transparent)}
+.cx-panel::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.6;background-image:radial-gradient(color-mix(in srgb,var(--primary) 26%,transparent) 1.2px,transparent 1.4px);background-size:22px 22px;
+ -webkit-mask-image:linear-gradient(180deg,#000,transparent 55%);mask-image:linear-gradient(180deg,#000,transparent 55%)}
+.cx-ring{position:absolute;z-index:-1;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--primary) 22%,transparent)}
+.cx-ring--a{width:300px;height:300px;top:-150px;inset-inline-start:-90px;box-shadow:0 0 0 40px color-mix(in srgb,var(--primary) 4%,transparent)}
+.cx-ring--b{width:200px;height:200px;bottom:-110px;inset-inline-end:-60px;border-style:dashed;animation:hdSpin 40s linear infinite}
+.cx-panel .sx-head{margin-bottom:clamp(22px,3vw,36px)}
+.cx{padding:10px 10px 18px;background:var(--surface);border:1px solid color-mix(in srgb,var(--primary) 10%,var(--line));box-shadow:0 18px 36px -30px color-mix(in srgb,var(--deep) 60%,transparent)}
+.cx-media{position:relative;background:radial-gradient(circle at 50% 58%,color-mix(in srgb,var(--primary) 12%,#fff) 0 44%,color-mix(in srgb,var(--primary) 5%,#fff) 45%)}
+.cx-media img{filter:drop-shadow(0 16px 18px color-mix(in srgb,var(--deep) 28%,transparent))}
+.cx--cut .cx-media img{padding:9%}
+.cx-go{box-shadow:0 0 0 6px var(--surface)}
+.cx:hover .cx-media img{transform:scale(1.07) translateY(-4px)}
+.mode-dark .cx-panel{background:radial-gradient(70% 90% at 100% 0%,color-mix(in srgb,var(--primary) 22%,transparent),transparent 70%),var(--surface)}
+.mode-dark .cx{background:var(--surface2)}
+.mode-dark .cx-media{background:radial-gradient(circle at 50% 58%,#fff 0 44%,#f1f1f1 45%)}
+.mode-dark .cx-go{box-shadow:0 0 0 6px var(--surface2)}
+.sx-div-line{height:3px}.sx-div-gem{padding:8px 14px}.sx-div-gem i{width:8px;height:8px}.sx-div-gem i:nth-child(2){width:10px;height:10px}
+/* ===== خبرنامه ===== */
+.nx{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(70% 120% at 0% 0%,color-mix(in srgb,var(--primary) 55%,transparent),transparent 70%),linear-gradient(130deg,var(--deep2),var(--deep));border:0;color:#fff;box-shadow:0 40px 70px -46px color-mix(in srgb,var(--deep) 85%,transparent)}
+.nx::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.45;background-image:radial-gradient(rgba(255,255,255,.18) 1.2px,transparent 1.4px);background-size:20px 20px;-webkit-mask-image:linear-gradient(90deg,transparent,#000);mask-image:linear-gradient(90deg,transparent,#000)}
+.nx .sx-eyebrow{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#fff}
+.nx-tx h2{color:#fff}.nx-tx p{color:rgba(255,255,255,.8)}
+.nx-ic{background:#fff;color:var(--deep);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.nx .news-form{background:rgba(255,255,255,.96);border-color:transparent}
+.nx .news-form .btn{background:var(--accent);color:#fff}
+.nx .news-msg{color:#fff}
+/* نوار متحرک بلک‌فرایدی: یک نوار صاف با مرز مشخص */
+.bf-tk{height:auto;padding:0;background:#0b0b0b;border-block:1px solid rgba(255,255,255,.12)}
+.bf-tk-row{position:relative;left:0;right:0;top:0;box-shadow:none}
+.bf-tk-row--a{transform:none;padding:14px 0;background:linear-gradient(90deg,#b0000b,var(--primary) 30%,var(--primary) 70%,#b0000b);border-block:3px solid #0b0b0b;outline:1px solid rgba(255,255,255,.18)}
+.bf-tk-row--b{transform:none;padding:9px 0;background:#f5f5f5}
+.bf-tk-row--b .bf-tk-track{font-size:clamp(.9rem,1.4vw,1.1rem)}
+/* ===== ویترین شناور در هیروی بنری ===== */
+.hx--banner .hx-inner{position:relative}
+.hx-show{position:absolute;inset-inline-end:clamp(12px,2vw,24px);top:50%;translate:0 -50%;display:grid;gap:14px;width:min(320px,28vw);z-index:2}
+.hx-sc{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 12px;border-radius:22px;color:#fff;
+ background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 24px 40px -22px rgba(0,0,0,.7);animation:hxScF 7s ease-in-out infinite}
+.hx-sc--2{margin-inline-end:42px;animation-delay:-2.3s}
+.hx-sc--3{animation-delay:-4.6s}
+@keyframes hxScF{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hx-sc-img{flex:none;width:74px;height:74px;border-radius:16px;background:#fff;overflow:hidden;display:grid;place-items:center}
+.hx-sc-img img{width:100%;height:100%;object-fit:contain}
+.hx-sc-tx{flex:1;min-width:0}
+.hx-sc-tx b{display:block;font-size:.92rem;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hx-sc-tx span{display:flex;align-items:center;gap:6px;font-weight:800;font-size:.92rem;margin-top:4px}
+.hx-sc-tx em{font-style:normal;font-size:.74rem;padding:2px 7px;border-radius:99px;background:var(--primary);color:var(--primary-ink)}
+.hx-sc-tx small{font-weight:600;opacity:.8;font-size:.72rem}
+.hx-sc-add{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--deep);transition:transform .25s}
+.hx-sc-add:hover{transform:scale(1.1)}
+.hx-sc-add .icon{width:16px;height:16px}
+@media (max-width:1100px){.hx-show{display:none}}
+@media (prefers-reduced-motion:reduce){.hx-sc{animation:none}}
+.hx-show{inset-inline-end:clamp(12px,16vw,300px)}
+.hx-sc--2{margin-inline-end:42px;animation-delay:-2.3s}
+/* ذرات برف در کل صفحه */
+.snowfx{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.snowfx i{position:absolute;top:-20px;width:calc(9px*var(--s));height:calc(9px*var(--s));border-radius:50%;
+ background:radial-gradient(circle,#fff 0 35%,rgba(255,255,255,.4) 60%,transparent 70%);box-shadow:0 0 0 1px rgba(170,40,50,.08),0 0 6px rgba(160,40,50,.18);opacity:.75;
+ animation:snowF var(--d) linear infinite;animation-delay:var(--dl)}
+@keyframes snowF{to{transform:translate(var(--x),105vh)}}
+@media (prefers-reduced-motion:reduce){.snowfx{display:none}}
+/* ===== سرتیتر بخش‌ها: تزئین ظریف ===== */
+.sx-head--center{position:relative;isolation:isolate}
+.sx-head--center::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(560px,90%);height:150%;translate:-50% -50%;border-radius:50%;
+ background:radial-gradient(closest-side,color-mix(in srgb,var(--primary) 9%,transparent),transparent 75%)}
+.sx-head--center .sx-eyebrow{position:relative}
+.sx-head--center .sx-eyebrow::before,.sx-head--center .sx-eyebrow::after{content:"";position:absolute;top:50%;width:46px;height:1.5px;
+ background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--primary) 50%,transparent));pointer-events:none}
+.sx-head--center .sx-eyebrow::before{right:calc(100% + 10px)}
+.sx-head--center .sx-eyebrow::after{left:calc(100% + 10px);transform:scaleX(-1)}
+.mode-dark .sx-head--center::before{background:radial-gradient(closest-side,color-mix(in srgb,var(--primary) 16%,transparent),transparent 75%)}
+/* کنتراست آیکون‌ها */
+.countdown--inline .countdown-label .icon,.hx-eyebrow .icon,.suggest-title .icon{color:var(--primary)}
+.mode-dark .countdown--inline .countdown-label .icon,.mode-dark .hx-eyebrow .icon,.mode-dark .suggest-title .icon{color:var(--accent)}
+.hx--banner .hx-eyebrow .icon{color:var(--primary)}
+.snowfx i{opacity:.55}

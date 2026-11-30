@@ -24,7 +24,7 @@
   --amz:#c8102e;
   --amz-ink:#ffffff;
 }
-.v2 .fz-media img{object-fit:cover;width:100%;height:100%;animation:none;filter:none}.v2 .fz-media{padding:0;overflow:hidden}
+.v2 .fz-media img{object-fit:cover;width:100%;height:100%;animation:none;filter:none}.v2 .fz-media{padding:0;overflow:hidden}.v2 .lk{grid-template-columns:1.4fr 1fr}.v2 .lk-media{aspect-ratio:16/9;align-self:center}@media (max-width:860px){.v2 .lk{grid-template-columns:1fr}}
 /* رنگ‌های مکمل نسخه‌ی ۲ */
 :root{--deep:#0f3b2a;--deep2:#17573d;--cream:#f8efe4;--blush:#fde8e6;--hi:#f3c56b;--prod-bg:#ffffff;--footer-bg:#0f3b2a}
 .hx-title{font-weight:400;line-height:1.35}.amz-w1{font-weight:400}.ab-title{font-weight:400}

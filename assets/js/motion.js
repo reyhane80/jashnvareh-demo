@@ -196,6 +196,23 @@
     if (next) next.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
     if (prev) prev.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
     track.addEventListener('scroll', function () { raf(upd); }, { passive: true });
+    /* اسکرول افقی با چرخ موس؛ در ابتدا و انتهای اسلایدر، صفحه عادی اسکرول می‌شود */
+    track.addEventListener('wheel', function (ev) {
+      if (Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) return;
+      var pos = Math.abs(track.scrollLeft), max = track.scrollWidth - track.clientWidth - 2;
+      if ((ev.deltaY > 0 && pos >= max) || (ev.deltaY < 0 && pos <= 1)) return;
+      ev.preventDefault();
+      track.scrollLeft -= ev.deltaY;
+    }, { passive: false });
+    /* کشیدن با موس */
+    var drag = null;
+    track.addEventListener('pointerdown', function (ev) { if (ev.pointerType !== 'mouse' || ev.button !== 0) return; drag = { x: ev.clientX, s: track.scrollLeft, moved: false }; });
+    window.addEventListener('pointermove', function (ev) {
+      if (!drag) return; var dx = ev.clientX - drag.x;
+      if (Math.abs(dx) > 5) { drag.moved = true; track.classList.add('is-drag'); }
+      if (drag.moved) track.scrollLeft = drag.s - dx;
+    });
+    window.addEventListener('pointerup', function () { if (drag && drag.moved) { track.addEventListener('click', function k(e) { e.preventDefault(); e.stopPropagation(); track.removeEventListener('click', k, true); }, true); } drag = null; track.classList.remove('is-drag'); });
     window.addEventListener('resize', upd);
     upd();
   });

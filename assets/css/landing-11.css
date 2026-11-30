@@ -24,7 +24,7 @@
   --amz:#2f6bff;
   --amz-ink:#ffffff;
 }
-.v2 .hx-main{aspect-ratio:auto;object-fit:contain;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 40px 50px rgba(20,30,70,.28));max-height:600px;width:auto;margin-inline:auto}.v2 .hx-media{isolation:isolate}.v2 .hx-media::before{content:"";position:absolute;z-index:-1;inset:8% 4%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--primary) 26%,transparent),color-mix(in srgb,var(--accent) 12%,transparent) 60%,transparent)}
+.v2 .hx-main{aspect-ratio:auto;object-fit:contain;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 40px 50px rgba(20,30,70,.28));max-height:600px;width:auto;margin-inline:auto}.v2 .hx-media{isolation:isolate}.v2 .hx-media::before{content:"";position:absolute;z-index:-1;inset:8% 4%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--primary) 26%,transparent),color-mix(in srgb,var(--accent) 12%,transparent) 60%,transparent)}.hx-fic{background:linear-gradient(135deg,color-mix(in srgb,var(--primary) 75%,#fff),var(--primary));color:#fff;box-shadow:0 8px 16px -8px var(--primary)}.v2 .hx-media{padding:6% 8%}.hx-fchip.hx-chip--1{top:30%;bottom:auto;inset-inline-end:-6%;inset-inline-start:auto}.hx-fchip.hx-chip--2{top:52%;bottom:auto;inset-inline-start:-2%;inset-inline-end:auto}.hx-fchip.hx-chip--3{top:auto;bottom:6%;inset-inline-end:2%;inset-inline-start:auto}@media (max-width:860px){.hx-fchip.hx-chip--1{inset-inline-end:0}.hx-fchip.hx-chip--2{inset-inline-start:0}}
 /* رنگ‌های مکمل نسخه‌ی ۲ */
 :root{--deep:#0b0b14;--deep2:#1a1f3a;--cream:#eef2fb;--blush:#f1edff;--hi:#a9c1ff;--prod-bg:#ffffff;--footer-bg:#0b0b14}
 
