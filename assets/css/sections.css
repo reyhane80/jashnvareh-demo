@@ -1,5 +1,5 @@
 /*!
- * جشنواره — چیدمان بخش‌های لندینگ‌ها (کارت‌ها، پس‌زمینه‌های مکمل و تایپوگرافی) | نسخه‌ی 1.8.0
+ * جشنواره — چیدمان بخش‌های لندینگ‌ها (کارت‌ها، پس‌زمینه‌های مکمل و تایپوگرافی) | نسخه‌ی 1.2.0
  * رنگ‌ها از متغیرهای فایل landing-xx.css خوانده می‌شوند.
  */
 .v2{--section:clamp(64px,8vw,112px);--shadow-soft:0 18px 40px -28px color-mix(in srgb,var(--deep) 55%,transparent);--shadow-card:0 2px 0 color-mix(in srgb,var(--line) 70%,transparent),0 24px 48px -36px color-mix(in srgb,var(--deep) 60%,transparent)}
