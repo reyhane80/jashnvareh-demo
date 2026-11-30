@@ -790,7 +790,7 @@ body.no-scroll{overflow:hidden}
 @media (max-width:420px){.header .container{gap:8px}.logo{font-size:1.05rem;min-width:0}.logo-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.logo-mark{width:36px;height:36px}.header-actions{gap:0}.icon-btn{width:40px;height:40px}}
 
 /* =====================================================================
-   نسخه‌ی 1.4.0
+   بخش‌های تکمیلی
    ===================================================================== */
 /* نوار اطلاعیه‌ی متحرک */
 .topbar-ticker{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -869,7 +869,7 @@ body.no-scroll{overflow:hidden}
 @media (max-width:560px){.footer-bottom{flex-direction:column;align-items:center;text-align:center}.footer-bottom span:last-child{text-align:center}.trust-badges{justify-content:flex-start}}
 
 /* =====================================================================
-   نسخه‌ی 1.4.0 — اصلاحات کنترل کیفیت
+   اصلاحات کنترل کیفیت
    ===================================================================== */
 /* منو با آیکون */
 .nav a{display:flex;align-items:center;gap:.4em}
@@ -951,7 +951,7 @@ input[type="email"]::placeholder{text-align:left}
 .wish-item .cart-remove{position:absolute;top:8px;inset-inline-end:8px;background:rgba(255,255,255,.92);color:#111}
 
 /* =====================================================================
-   نسخه‌ی 1.4.0
+   بخش‌های تکمیلی
    ===================================================================== */
 /* آواتار نظرات با آیکون */
 .avatar .icon{width:22px;height:22px}
@@ -1000,7 +1000,7 @@ a.faq-contact:hover{border-color:color-mix(in srgb,var(--primary) 50%,transparen
 .toast span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* =====================================================================
-   نسخه‌ی 1.4.0 — تعادل سوالات متداول و چیدمان فوتر
+   تعادل سوالات متداول و چیدمان فوتر
    ===================================================================== */
 .faq-wrap{align-items:center;row-gap:clamp(28px,4vw,44px)}
 .faq-wrap .faq-contacts{grid-column:1/-1;grid-template-columns:repeat(4,1fr);margin:0}
@@ -1028,7 +1028,7 @@ a.faq-contact:hover{border-color:color-mix(in srgb,var(--primary) 50%,transparen
 .footer-copy{opacity:.7}
 
 /* =====================================================================
-   نسخه‌ی 1.4.0 — طراحی تازه‌ی سبد خرید و علاقه‌مندی‌ها
+   طراحی تازه‌ی سبد خرید و علاقه‌مندی‌ها
    ===================================================================== */
 .drawer-panel{background:var(--bg)}
 .drawer-head{position:relative;gap:12px;padding:20px 22px;border-bottom:0;background:linear-gradient(135deg,color-mix(in srgb,var(--primary) 16%,var(--bg)),color-mix(in srgb,var(--accent) 10%,var(--bg)));overflow:hidden}
@@ -1089,7 +1089,7 @@ a.faq-contact:hover{border-color:color-mix(in srgb,var(--primary) 50%,transparen
 .cart-item+.suggest,.wish-group+.suggest{margin-top:18px}
 
 /* =====================================================================
-   نسخه‌ی 1.5.0 — پیشنهاد شگفت‌انگیز، چیدمان‌های متفاوت و حرکت‌ها
+   پیشنهاد شگفت‌انگیز، چیدمان‌های متفاوت و حرکت‌ها
    ===================================================================== */
 
 /* ---------- پیشنهاد شگفت‌انگیز ---------- */
