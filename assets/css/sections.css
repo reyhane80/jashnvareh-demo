@@ -827,3 +827,27 @@
 .mode-dark .cx2 .cx-name{color:#fff}
 .cx2 .cx-media{padding:13px}
 .cx2 .cx-frame{box-shadow:0 0 0 4px #fff,0 0 0 6.5px color-mix(in srgb,var(--cc) 55%,transparent),0 20px 32px -18px color-mix(in srgb,var(--cc) 85%,#000)}
+/* ===== کارت محصول: قاب رنگی هماهنگ با عکس ===== */
+.px2{border-radius:28px;background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 8%,#fff),#fff 45%);border:1px solid color-mix(in srgb,var(--cc) 20%,transparent);
+ box-shadow:0 22px 40px -32px color-mix(in srgb,var(--cc) 75%,transparent);transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.px2:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--cc) 42%,transparent);box-shadow:0 30px 50px -28px color-mix(in srgb,var(--cc) 80%,transparent)}
+.px2 .card-media{position:relative;overflow:visible;margin:10px 10px 0;padding:12px;border-radius:22px;border:0;
+ background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--cc) 28%,#fff),color-mix(in srgb,var(--cc) 12%,#fff) 70%)}
+.px2 .card-media::before{content:"";position:absolute;inset:6px;border-radius:17px;border:1.5px dashed color-mix(in srgb,var(--cc) 42%,transparent);pointer-events:none;z-index:0}
+.px2-frame{position:relative;z-index:1;display:block;aspect-ratio:1;border-radius:16px;overflow:hidden;
+ background:radial-gradient(circle at 50% 60%,#fff 0 42%,color-mix(in srgb,var(--cc) 7%,#fff) 72%);
+ box-shadow:0 0 0 4px #fff,0 0 0 6px color-mix(in srgb,var(--cc) 50%,transparent),0 18px 28px -18px color-mix(in srgb,var(--cc) 85%,#000)}
+.px2--photo .px2-frame{background:#fff}
+.px2 .px2-frame img{width:100%;height:100%;object-fit:contain;padding:9%;filter:drop-shadow(0 12px 12px color-mix(in srgb,var(--cc) 30%,transparent));transition:transform .6s var(--ease)}
+.px2--photo .px2-frame img{padding:0;filter:none}
+.px2:hover .px2-frame img{transform:scale(1.06)}
+.px2 .badge{z-index:3;top:18px;inset-inline-start:18px;background:var(--cc);color:#fff;box-shadow:0 6px 14px -6px var(--cc)}
+.px2 .card-tools{z-index:3;top:18px;inset-inline-end:18px}
+.px2 .cx-dot--a{inset-inline-end:auto;inset-inline-start:50%;top:-4px}
+.px2 .card-cat{color:color-mix(in srgb,var(--cc) 60%,var(--text));background:color-mix(in srgb,var(--cc) 12%,#fff)}
+.px2 .px-off{background:color-mix(in srgb,var(--cc) 14%,#fff);color:color-mix(in srgb,var(--cc) 70%,#000)}
+.px2 .sold-bar span{background:linear-gradient(90deg,color-mix(in srgb,var(--cc) 55%,#fff),var(--cc))!important}
+.mode-dark .px2{background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 18%,var(--surface2)),var(--surface2) 50%)}
+.mode-dark .px2 .card-cat{background:color-mix(in srgb,var(--cc) 25%,var(--surface2));color:#fff}
+.mode-dark .px2 .px-off{background:color-mix(in srgb,var(--cc) 30%,var(--surface2));color:#fff}
+.px2 .card-cat{padding:3px 10px;border-radius:99px;font-weight:800;font-size:.76rem}
