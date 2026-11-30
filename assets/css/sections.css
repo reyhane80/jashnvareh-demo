@@ -756,3 +756,45 @@
 .mode-dark .countdown--inline .countdown-label .icon,.mode-dark .hx-eyebrow .icon,.mode-dark .suggest-title .icon{color:var(--accent)}
 .hx--banner .hx-eyebrow .icon{color:var(--primary)}
 .snowfx i{opacity:.55}
+/* ===== کارت تکمیلی خرید بر اساس بودجه ===== */
+.bg-more{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:8px;padding:24px;border-radius:26px;color:#fff;
+ background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px dashed rgba(255,255,255,.35);backdrop-filter:blur(10px);transition:transform .35s var(--ease),background .35s}
+.bg-more:hover{transform:translateY(-4px);background:linear-gradient(150deg,rgba(255,255,255,.24),rgba(255,255,255,.08))}
+.bg-more--2{grid-column:span 2}.bg-more--3{grid-column:span 3}
+.bg-more-rings{position:absolute;z-index:-1;width:260px;height:260px;top:-90px;inset-inline-end:-80px;border-radius:50%;border:1.5px solid rgba(255,255,255,.22);box-shadow:0 0 0 34px rgba(255,255,255,.05),0 0 0 70px rgba(255,255,255,.03);animation:hdSpin 30s linear infinite}
+.bg-more-ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin-bottom:auto;background:var(--hi,#f3c56b);color:var(--deep);box-shadow:0 16px 30px -14px rgba(0,0,0,.6);animation:hdFloat 5s ease-in-out infinite}
+.bg-more-ic .icon{width:30px;height:30px}
+.bg-more b{font-size:1.25rem;font-weight:900;line-height:1.4}
+.bg-more small{font-size:.86rem;line-height:1.8;opacity:.8}
+.bg-more-go{display:inline-flex;align-items:center;gap:8px;margin-top:8px;padding:.55rem 1.1rem;border-radius:99px;background:#fff;color:var(--deep);font-weight:800;font-size:.88rem}
+.bg-more-go .icon{width:16px;height:16px}
+@media (max-width:1000px){.bg-more--2,.bg-more--3{grid-column:span 2}.bg-more{min-height:220px}}
+@media (max-width:640px){.bg-more{grid-column:1/-1!important;min-height:0}.bg-more-ic{margin-bottom:6px}}
+/* ===== نشان درباره‌ی ما: خوانا ===== */
+.ab2-badge{gap:14px;padding:12px 22px 12px 12px;border-radius:24px;border:0;box-shadow:0 0 0 6px color-mix(in srgb,var(--surface) 70%,transparent),0 24px 44px -22px color-mix(in srgb,var(--deep) 65%,transparent)}
+.ab2-badge .ab2-badge-ic{width:56px;height:56px;border-radius:18px;font-size:1rem;background:linear-gradient(135deg,color-mix(in srgb,var(--primary) 70%,#fff),var(--primary));color:#fff;opacity:1}
+.ab2-badge .ab2-badge-ic .icon{width:28px;height:28px;color:#fff;stroke:#fff;stroke-width:2}
+.ab2-badge b{font-size:2rem;color:var(--primary)}
+.ab2-badge div span{display:block;font-size:.88rem;color:var(--text);font-weight:800}
+.mode-dark .ab2-badge b{color:var(--accent)}
+/* ===== سرتیتر محصولات حراج ===== */
+.ps-head{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(18px,3vw,40px);
+ margin-bottom:clamp(24px,3vw,36px);padding:clamp(22px,3vw,36px) clamp(20px,3.4vw,44px);border-radius:30px;color:#fff;background:linear-gradient(120deg,#151515,#2a1416 60%,#3a1015)}
+.ps-stripes{position:absolute;inset:0;z-index:-1;opacity:.5;background:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(255,255,255,.04) 22px 44px);
+ -webkit-mask-image:linear-gradient(270deg,#000,transparent 70%);mask-image:linear-gradient(270deg,#000,transparent 70%)}
+.ps-head::after{content:"SALE";position:absolute;z-index:-1;inset-inline-start:30%;bottom:-.25em;font:900 clamp(5rem,12vw,9rem)/1 var(--font-en,system-ui),sans-serif;letter-spacing:.06em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.08);direction:ltr}
+.ps-stamp{position:relative;width:132px;height:132px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--accent,#d62839);box-shadow:0 20px 40px -16px rgba(214,40,57,.8);rotate:-8deg}
+.ps-ring{position:absolute;inset:-9px;border-radius:50%;border:2px dashed rgba(255,255,255,.45);animation:hdSpin 18s linear infinite}
+.ps-stamp b{font-size:2.3rem;font-weight:900;line-height:1}
+.ps-stamp small{font-size:.8rem;font-weight:700;opacity:.9}
+.ps-tx .sx-eyebrow{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff}
+.ps-tx .sx-title{color:#fff;margin:12px 0 6px}
+.ps-tx .sx-title::after{inset-inline-start:0;translate:0 0}
+.ps-tx p{color:rgba(255,255,255,.75);margin-top:14px}
+.ps-stats{display:grid;gap:10px}
+.ps-stats li{display:flex;align-items:center;gap:12px;padding:10px 16px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.ps-stats b{min-width:54px;font-size:1.3rem;font-weight:900;color:#ff5a66}
+.ps-stats b .icon{width:24px;height:24px}
+.ps-stats span{font-size:.88rem;font-weight:700;opacity:.85}
+@media (max-width:860px){.ps-head{grid-template-columns:auto 1fr}.ps-stats{grid-column:1/-1;grid-template-columns:repeat(3,1fr)}.ps-stats li{flex-direction:column;text-align:center;gap:4px}}
+@media (max-width:520px){.ps-head{grid-template-columns:1fr;justify-items:start}.ps-stamp{width:104px;height:104px}.ps-stamp b{font-size:1.8rem}}
