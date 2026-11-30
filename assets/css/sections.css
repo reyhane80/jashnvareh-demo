@@ -803,3 +803,27 @@
 .bx-media:has(.bx-one){aspect-ratio:16/9}
 .bx-one{position:absolute;inset:0}.bx-one img{width:100%;height:100%;object-fit:contain;background:#f4f4f6}
 .bx-media:has(.bx-one){aspect-ratio:1408/768}.bx-one img{object-fit:cover}
+/* ===== کارت دسته‌بندی: قاب رنگی هماهنگ با عکس ===== */
+.cx2{padding:12px 12px 22px;border-radius:30px;background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 9%,#fff),#fff 62%);border:1px solid color-mix(in srgb,var(--cc) 22%,transparent);
+ box-shadow:0 22px 40px -30px color-mix(in srgb,var(--cc) 70%,transparent);transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.cx2:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--cc) 45%,transparent);box-shadow:0 30px 50px -28px color-mix(in srgb,var(--cc) 80%,transparent)}
+.cx2 .cx-media{position:relative;isolation:isolate;overflow:visible;padding:12px;border-radius:24px;
+ background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--cc) 30%,#fff),color-mix(in srgb,var(--cc) 14%,#fff) 70%)}
+.cx2 .cx-media::before{content:"";position:absolute;inset:6px;border-radius:19px;border:1.5px dashed color-mix(in srgb,var(--cc) 45%,transparent);z-index:-1;pointer-events:none}
+.cx2 .cx-frame{position:relative;display:block;height:100%;border-radius:18px;overflow:hidden;background:#fff;
+ box-shadow:0 0 0 4px #fff,0 0 0 5.5px color-mix(in srgb,var(--cc) 40%,transparent),0 18px 30px -18px color-mix(in srgb,var(--cc) 85%,#000)}
+.cx2.cx--cut .cx-frame{background:radial-gradient(circle at 50% 60%,#fff 0 42%,color-mix(in srgb,var(--cc) 8%,#fff) 70%)}
+.cx2 .cx-frame img{width:100%;height:100%;object-fit:contain;padding:0;filter:none}
+.cx2.cx--cut .cx-frame img{padding:10%;filter:drop-shadow(0 14px 14px color-mix(in srgb,var(--cc) 35%,transparent))}
+.cx2:hover .cx-frame img{transform:scale(1.06)}
+.cx-dot{position:absolute;z-index:2;border-radius:50%;background:var(--cc);pointer-events:none;transition:transform .45s var(--ease)}
+.cx-dot--a{width:12px;height:12px;top:-4px;inset-inline-end:22px;box-shadow:0 0 0 4px #fff}
+.cx-dot--b{width:7px;height:7px;bottom:22px;inset-inline-start:-3px;opacity:.7;box-shadow:0 0 0 3px #fff}
+.cx2:hover .cx-dot--a{transform:translateY(-4px) scale(1.15)}
+.cx2 .cx-go{background:var(--cc);color:#fff;box-shadow:0 0 0 6px #fff,0 10px 20px -8px var(--cc)}
+.cx2 .cx-name{color:color-mix(in srgb,var(--cc) 45%,var(--text))}
+.mode-dark .cx2{background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 18%,var(--surface2)),var(--surface2) 62%)}
+.mode-dark .cx2 .cx-go{box-shadow:0 0 0 6px var(--surface2)}
+.mode-dark .cx2 .cx-name{color:#fff}
+.cx2 .cx-media{padding:13px}
+.cx2 .cx-frame{box-shadow:0 0 0 4px #fff,0 0 0 6.5px color-mix(in srgb,var(--cc) 55%,transparent),0 20px 32px -18px color-mix(in srgb,var(--cc) 85%,#000)}
