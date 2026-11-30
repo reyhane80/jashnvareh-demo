@@ -24,7 +24,7 @@
   --amz:#3a302b;
   --amz-ink:#ffffff;
 }
-.v2 .fz-media img{object-fit:cover;width:100%;height:100%}.v2 .fz-media{padding:0;overflow:hidden}
+.v2 .fz-media img{object-fit:cover;width:100%;height:100%;animation:none;filter:none}.v2 .fz-media{padding:0;overflow:hidden}
 /* رنگ‌های مکمل نسخه‌ی ۲ */
 :root{--deep:#2b2522;--deep2:#463a33;--cream:#f3eae1;--blush:#f8e8e2;--hi:#f3c56b;--prod-bg:#ffffff;--footer-bg:#2b2522}
 

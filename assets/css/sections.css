@@ -583,7 +583,7 @@
 @media (max-width:1000px){.bg-panel{grid-auto-flow:row;grid-template-columns:repeat(2,1fr);grid-auto-columns:auto}}
 @media (max-width:640px){.bg-panel{grid-template-columns:repeat(2,1fr);gap:10px}.bg-media{width:100%}.bg-name{font-size:.88rem}.bg-tx .price-now{font-size:1rem}.bg-add{width:36px;height:36px}}
 .bg-wrap{align-items:center}
-.bg-panel{height:auto;align-items:start}
+.bg-panel{height:auto;align-items:stretch}
 .bg-name{min-height:0}
 .bg-tx{padding-bottom:8px}
-.bg-foot{margin-top:6px}
+.bg-foot{margin-top:auto;padding-top:6px}
