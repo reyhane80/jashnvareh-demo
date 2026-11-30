@@ -851,3 +851,15 @@
 .mode-dark .px2 .card-cat{background:color-mix(in srgb,var(--cc) 25%,var(--surface2));color:#fff}
 .mode-dark .px2 .px-off{background:color-mix(in srgb,var(--cc) 30%,var(--surface2));color:#fff}
 .px2 .card-cat{padding:3px 10px;border-radius:99px;font-weight:800;font-size:.76rem}
+/* ===== قاب یکسان (رنگ اصلی لندینگ) برای همه‌ی تصاویر محصول ===== */
+.v2 .amz-media,.bg2 .bg-media{position:relative;border:0!important;
+ box-shadow:0 0 0 4px #fff,0 0 0 6px color-mix(in srgb,var(--primary) 45%,transparent),0 16px 26px -18px color-mix(in srgb,var(--primary) 80%,#000)!important}
+.v2 .amz-media{background:radial-gradient(circle at 50% 60%,#fff 0 42%,color-mix(in srgb,var(--primary) 7%,#fff) 72%)!important;margin:6px}
+.v2 .amz-media img{filter:drop-shadow(0 12px 12px color-mix(in srgb,var(--primary) 28%,transparent))}
+.bg2 .bg-media{background:radial-gradient(circle at 50% 60%,#fff 0 42%,color-mix(in srgb,var(--primary) 7%,#fff) 72%);margin:6px 6px 4px}
+.bg2 .bg-media img{padding:8%;filter:drop-shadow(0 10px 10px color-mix(in srgb,var(--primary) 26%,transparent))}
+.bg2 .bg-card{border-radius:24px}
+.bx-media:has(.bx-one){border-radius:20px;box-shadow:0 0 0 4px #fff,0 0 0 6px color-mix(in srgb,var(--primary) 45%,transparent),0 18px 30px -20px color-mix(in srgb,var(--primary) 80%,#000);margin:14px 14px 0}
+.bx-col{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--primary) 30%,transparent)}
+.hx-sc-img{box-shadow:0 0 0 3px #fff,0 0 0 4.5px color-mix(in srgb,var(--primary) 55%,transparent)}
+.mode-dark .v2 .amz-media,.mode-dark .bg2 .bg-media{box-shadow:0 0 0 4px var(--surface2),0 0 0 6px color-mix(in srgb,var(--primary) 60%,transparent)!important}
