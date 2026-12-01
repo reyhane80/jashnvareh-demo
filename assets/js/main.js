@@ -33,6 +33,14 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   var fa = function (n) { return Number(n).toLocaleString('fa-IR'); };
+  /* ارقام فارسی در فیلدها: تبدیل هنگام تایپ و خواندن عدد از متن فارسی */
+  var toEnD = function (v) { return String(v).replace(/[۰-۹]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d); }).replace(/[٠-٩]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); }); };
+  var toFaD = function (v) { return String(v).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; }); };
+  var num = function (v) { return parseInt(toEnD(v), 10); };
+  document.addEventListener('input', function (e) {
+    var t = e.target; if (!t.matches || !t.matches('.qty input, input[type="tel"]')) return;
+    var p = t.selectionStart, v = toFaD(t.value); if (v !== t.value) { t.value = v; try { t.setSelectionRange(p, p); } catch (er) {} }
+  });
   var money = function (n) { return fa(n) + ' <small>تومان</small>'; };
   var store = {
     get: function (k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -246,7 +254,7 @@
         '<img src="' + esc(i.img) + '" alt="" width="72" height="72" loading="lazy">' +
         '<div>' + (i.cat ? '<span class="card-cat">' + esc(i.cat) + '</span>' : '') + '<h4>' + esc(i.name) + '</h4><div class="cart-price"><span class="price-now">' + money(i.price * i.qty) + '</span>' + (i.old > i.price ? '<span class="price-old">' + fa(i.old * i.qty) + '</span>' : '') + '</div>' +
         '<div class="qty" role="group" aria-label="تعداد"><button type="button" data-q="+1" aria-label="افزایش">' + icon('plus') + '</button>' +
-        '<input type="number" min="1" max="99" value="' + i.qty + '" aria-label="تعداد" inputmode="numeric">' +
+        '<input type="text" value="' + toFaD(i.qty) + '" aria-label="تعداد" inputmode="numeric" maxlength="2">' +
         '<button type="button" data-q="-1" aria-label="کاهش">' + icon('minus') + '</button></div></div>' +
         '<button type="button" class="cart-remove" aria-label="حذف از سبد">' + icon('trash') + '</button></div>';
     }).join('') + suggest('cart');
@@ -276,7 +284,7 @@
       if (!e.target.matches('input')) return;
       var row = e.target.closest('.cart-item');
       var item = cart.find(function (i) { return i.id === row.dataset.id; });
-      item.qty = Math.max(1, Math.min(99, parseInt(e.target.value, 10) || 1)); saveCart();
+      item.qty = Math.max(1, Math.min(99, num(e.target.value) || 1)); saveCart();
     });
   }
 
@@ -324,7 +332,7 @@
         if (res !== true) { $('.field-error', field).textContent = res; if (ok) input.focus(); ok = false; }
       });
       if (!ok) return;
-      var code = 'JS-' + Math.floor(100000 + Math.random() * 899999);
+      var code = 'JS-' + toFaD(Math.floor(100000 + Math.random() * 899999));
       var order = buildOrder(code);
       var finish = function () {
         $('[data-order-code]').textContent = code;
@@ -363,7 +371,7 @@
       /* اگر محصول به صفحه‌ی فروشگاه اصلی لینک شده باشد، به همان صفحه می‌رود */
       if (src.dataset.link) { window.location.href = src.dataset.link; return; }
       var qtyInput = add.dataset.qty ? document.getElementById(add.dataset.qty) : null;
-      addToCart(readProduct(src), qtyInput ? Math.max(1, parseInt(qtyInput.value, 10) || 1) : 1);
+      addToCart(readProduct(src), qtyInput ? Math.max(1, num(qtyInput.value) || 1) : 1);
       if (add.closest('.modal')) closeLayer(add.closest('.modal'));
     }
     var all = e.target.closest('[data-add-all]');
@@ -387,7 +395,7 @@
   $$('.qty[data-standalone]').forEach(function (q) {
     var input = $('input', q);
     $$('[data-q]', q).forEach(function (b) {
-      b.addEventListener('click', function () { input.value = Math.max(1, Math.min(99, (parseInt(input.value, 10) || 1) + (+b.dataset.q))); });
+      b.addEventListener('click', function () { input.value = toFaD(Math.max(1, Math.min(99, (num(input.value) || 1) + (+b.dataset.q)))); });
     });
   });
 
@@ -480,6 +488,18 @@
   tabs.forEach(function (t) { t.addEventListener('click', function () { applyFilter(t.dataset.filter); }); });
   if (moreBtn) moreBtn.addEventListener('click', function () { expanded = true; applyFilter('all'); });
   if (tabs.length) applyFilter('all');
+  /* جست‌وجوی هدر: فیلتر محصولات بر اساس نام */
+  $$('[data-hsearch]').forEach(function (f) {
+    var inp = $('input', f);
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var q = inp.value.trim(); expanded = true; applyFilter('all');
+      if (q) { tabs.forEach(function (t) { t.setAttribute('aria-pressed', 'false'); });
+        var hit = 0; cards.forEach(function (c) { var m = c.textContent.indexOf(q) > -1; c.classList.toggle('is-hidden', !m); if (m) hit++; });
+        if (!hit) { applyFilter('all'); toast('محصولی با این نام پیدا نشد', 'search'); return; } }
+      var p = document.getElementById('products'); if (p) p.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
   /* کلیک روی دسته‌بندی‌ها: فیلتر و رفتن به محصولات */
   $$('[data-cat-link]').forEach(function (a) {
     a.addEventListener('click', function (e) {
@@ -558,7 +578,7 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim())) {
         msg.textContent = 'لطفاً یک ایمیل معتبر وارد کنید.'; input.focus(); return;
       }
-      msg.innerHTML = 'عضویت شما ثبت شد. کد تخفیف شما: <span class="coupon"><span>' + esc(f.dataset.code) + '</span><button type="button" data-copy="' + esc(f.dataset.code) + '">کپی</button></span>';
+      msg.innerHTML = 'عضویت شما ثبت شد. کد تخفیف شما: <span class="coupon"><span>' + esc(toFaD(f.dataset.code)) + '</span><button type="button" data-copy="' + esc(toFaD(f.dataset.code)) + '">کپی</button></span>';
       input.value = '';
     });
   });
